@@ -1,33 +1,52 @@
-### Hi, I'm Abeer.
+# Abeer Makin
 
-**CS @ UWaterloo** | **Full Stack Engineer & AI Specialist** *Building agentic systems, financial infrastructure, and high-performance tools.*
+**Computer Science @ University of Waterloo · Full-Stack & AI Engineer**
 
----
+I build agentic systems, financial infrastructure and high-performance tools.
 
-### 🚀 Flagship Engineering
-
-| Project | Stack | Description |
-| :--- | :--- | :--- |
-| **[OffsetAI](https://github.com/am101j/stocks-ai)** | `LangGraph` `MCP` `Pinecone` `Gemini 2.0` | **Agentic Financial Analyst.** Autonomous multi-agent system using MCP for secure local tool execution. |
-| **[Communify](https://github.com/shauraya-mohan/uofthacks-13)** | `Next.js 16` `FastAPI` `Gemini Vision` | **GovTech Platform.** Deployed city services app using multi-modal AI. **UofTHacks 13.** |
-| **[RiskPulse](https://github.com/am101j/loan-default)** | `Python` `XGBoost` `OCR` `Postgres` | **Enterprise Risk Engine.** Credit default prediction system trained on 150k+ records. |
-| **[PulseAI](https://github.com/sweller226/pulseAI/tree/main)** | `C++` `Python` `WebSockets` `OpenCV` | **Real-Time Bio-Monitor.** Video pipeline with a custom **C++ to Python TCP bridge**. |
+[Portfolio](https://www.abeerm.me) · [LinkedIn](https://linkedin.com/in/abeer-makin)
 
 ---
 
-### 💼 Professional Experience
-* **Software Engineeer** @ **Shopify** - Flow Tasks 
-* **Technology Consultant** @ **EY (Ernst & Young)** - AI Agents for data transformations.
-* **Software Engineer Intern** @ **Wipro** - Automated onboarding for 1000+ hires using AWS/Docker.
-* **Software Engineer Intern** @ **West Berkshire Council** - Optimized SQL latency by 20%.
+## Selected Work
+
+### [OffsetAI](https://github.com/am101j/stocks-ai)
+An agentic financial analyst: autonomous multi-agent system with secure local tool execution over MCP.  
+`LangGraph` `MCP` `Pinecone` `Gemini 2.0`
+
+### [Communify](https://github.com/shauraya-mohan/uofthacks-13)
+A deployed city services platform powered by multimodal AI. Built at UofTHacks 13.  
+`Next.js 16` `FastAPI` `Gemini Vision`
+
+### [RiskPulse](https://github.com/am101j/loan-default)
+A credit default prediction engine trained on 150k+ records.  
+`Python` `XGBoost` `OCR` `Postgres`
+
+### [PulseAI](https://github.com/sweller226/pulseAI/tree/main)
+A real-time bio-monitoring video pipeline with a custom C++ to Python TCP bridge.  
+`C++` `Python` `WebSockets` `OpenCV`
 
 ---
 
-### 🛠️ Tech Stack
+## Experience
 
-* **Languages:** Python (Advanced), TypeScript, Java, SQL, C++, C#
-* **AI/ML:** LangGraph, RAG, CrewAI, PyTorch, XGBoost
-* **Infrastructure:** AWS, Docker, Kubernetes, CI/CD
-* **Web:** Next.js 15, React, FastAPI, Tailwind CSS
+**Shopify** · Software Engineer  
+Flow Tasks
 
-[**Portfolio Website**](https://www.abeerm.me) | [**LinkedIn**](https://linkedin.com/in/abeer-makin)
+**EY** · Technology Consultant  
+AI agents for data transformation
+
+**Wipro** · Software Engineer Intern  
+Automated onboarding for 1,000+ hires with AWS and Docker
+
+**West Berkshire Council** · Software Engineer Intern  
+Cut SQL latency by 20%
+
+---
+
+## Toolbox
+
+**Languages**: Python, TypeScript, Java, SQL, C++, C#  
+**AI/ML**: LangGraph, RAG, CrewAI, PyTorch, XGBoost  
+**Web**: Next.js, React, FastAPI, Tailwind CSS  
+**Infrastructure**: AWS, Docker, Kubernetes, CI/CD
